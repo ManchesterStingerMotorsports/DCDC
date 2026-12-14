@@ -1101,6 +1101,164 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Converter_DCDC:-HV_pc"
 			(power global)
 			(pin_names
@@ -13091,12 +13249,6 @@
 		(uuid "a391f3e2-6e74-458a-a068-f0c1d9791753")
 	)
 	(junction
-		(at 391.16 147.32)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a413c5ba-66ef-4042-af9e-961b07a378f7")
-	)
-	(junction
 		(at 148.59 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -13533,12 +13685,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f970189f-469f-4ba4-9eae-d64472b2cf36")
-	)
-	(junction
-		(at 391.16 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd5777d8-2d3b-4e91-a38b-c5b078bdce3e")
 	)
 	(junction
 		(at 297.815 142.24)
@@ -14044,16 +14190,6 @@
 			(type default)
 		)
 		(uuid "11142358-bf04-48b5-b414-d00853085e29")
-	)
-	(wire
-		(pts
-			(xy 391.16 144.78) (xy 391.16 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11338532-2030-481f-a6f7-368af2145813")
 	)
 	(wire
 		(pts
@@ -14565,6 +14701,16 @@
 			(type default)
 		)
 		(uuid "26805e49-d43d-4198-a01d-74afcaa3b659")
+	)
+	(wire
+		(pts
+			(xy 393.7 139.7) (xy 391.16 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26fd108c-ce3f-40a4-9845-d13228277e52")
 	)
 	(wire
 		(pts
@@ -15519,6 +15665,16 @@
 	)
 	(wire
 		(pts
+			(xy 391.16 142.24) (xy 391.16 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "495521e4-3cc0-41eb-bc85-cd43e08328bb")
+	)
+	(wire
+		(pts
 			(xy 160.02 147.32) (xy 160.02 153.67)
 		)
 		(stroke
@@ -15556,16 +15712,6 @@
 			(type default)
 		)
 		(uuid "4ac5925f-976b-4324-8051-a10992ee6b02")
-	)
-	(wire
-		(pts
-			(xy 391.16 128.27) (xy 391.16 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4b01195b-c7b2-4663-8f75-97ae43cb367c")
 	)
 	(wire
 		(pts
@@ -15987,6 +16133,16 @@
 			(type default)
 		)
 		(uuid "5649ff81-c733-49a9-86b4-1d2926f163e1")
+	)
+	(wire
+		(pts
+			(xy 391.16 128.27) (xy 391.16 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56a260bc-343d-41c2-8f27-fb441d1709d9")
 	)
 	(wire
 		(pts
@@ -17933,16 +18089,6 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 147.32) (xy 391.16 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fecfdbb-31b3-42cd-9212-f752a4262404")
-	)
-	(wire
-		(pts
 			(xy 297.815 142.24) (xy 297.815 116.84)
 		)
 		(stroke
@@ -18292,16 +18438,6 @@
 			(type default)
 		)
 		(uuid "ae958e95-3cb8-4420-8c70-4da5ad67f039")
-	)
-	(wire
-		(pts
-			(xy 391.16 134.62) (xy 391.16 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af32f743-600f-4183-baa9-98141f5c6637")
 	)
 	(wire
 		(pts
@@ -19582,6 +19718,16 @@
 			(type default)
 		)
 		(uuid "e5b7c62a-44f6-4c70-9880-9e69a9460b15")
+	)
+	(wire
+		(pts
+			(xy 393.7 142.24) (xy 391.16 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6091ad5-96a4-4783-abb3-2bfc4c84b081")
 	)
 	(wire
 		(pts
@@ -21727,89 +21873,6 @@
 			(project "DCDCv9-3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:2068320201")
-		(at 391.16 134.62 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0872e299-f363-4a44-aa87-41dee945a85a")
-		(property "Reference" "J6"
-			(at 393.446 128.016 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Vert"
-			(at 393.446 130.556 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Molex Microfit Vert"
-			(at 391.16 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/2068320201?display=pdf"
-			(at 391.16 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "770d6c53-9395-4e50-8d8d-0c7a170dc00a")
-		)
-		(pin "2"
-			(uuid "68242a46-6d19-401b-a512-f4932564f76e")
-		)
-		(instances
-			(project "DCDCv9-3"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -43496,6 +43559,198 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 398.78 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c2641f4d-f415-4392-b016-13a7e4197d63")
+		(property "Reference" "J1"
+			(at 401.32 139.6999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MegaFit"
+			(at 401.32 142.2399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "customFootprints:2002411132"
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail/2002411132?display=pdf"
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFN" "Molex"
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MFP" "2002411132"
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PN" ""
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PL" ""
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S1PC" ""
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PN" ""
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PL" ""
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "S2PC" ""
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ASSM" ""
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourced" ""
+			(at 398.78 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "debafd0c-0f8f-4424-8a33-daf3725a5164")
+		)
+		(pin "2"
+			(uuid "ebaa898e-800f-4ce7-8a0b-976ff262619a")
+		)
+		(instances
+			(project "DCDCv9-3"
+				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 77.47 33.02 270)
 		(unit 1)
@@ -48132,89 +48387,6 @@
 			(project "DCDCv9-3"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "D9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:2068320201")
-		(at 391.16 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f5a96aad-140c-46e2-9586-8642f6fb3f8b")
-		(property "Reference" "J7"
-			(at 393.7 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Molex Vert"
-			(at 393.7 153.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Molex Microfit Vert"
-			(at 391.16 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.molex.com/en-us/products/part-detail-pdf/2068320201?display=pdf"
-			(at 391.16 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1e04f41f-a839-4f4c-bbee-9934ab3f7ec1")
-		)
-		(pin "2"
-			(uuid "a4efbb42-6afe-418b-85fe-ada76cac6dab")
-		)
-		(instances
-			(project "DCDCv9-3"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J7")
 					(unit 1)
 				)
 			)

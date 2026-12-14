@@ -1,15 +1,15 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 2,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
     "hidden_nets": [],
-    "high_contrast_mode": 0,
+    "high_contrast_mode": 1,
     "net_color_mode": 1,
     "opacity": {
       "images": 0.23000000417232513,
-      "pads": 0.25,
+      "pads": 0.5400000214576721,
       "shapes": 0.25999999046325684,
       "tracks": 1.0,
       "vias": 0.30000001192092896,
@@ -51,7 +51,7 @@
       "board_outline_area",
       "ly_points"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffffff_ffffffff",
+    "visible_layers": "ffffffff_ffffffff_fffffff5_5755ffff",
     "zone_display_mode": 0
   },
   "git": {

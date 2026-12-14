@@ -1,0 +1,4 @@
+﻿Quantity per board,Würth Order Code,Manufacturer,Description,Designators,Replaces (schematic part),Link
+3,61300211121,Würth Elektronik,"WR-PHD 2.54 mm pin header, 1 row, 2 pins, straight THT, gold-plated","J2,J4,J8",Molex 42375-2486,https://octopart.com/part/wurth-elektronik/61300211121
+1,74438357047,Würth Elektronik,"WE-MAPI 4030 SMT power inductor, 4.7 µH ±20 %, 5.1 A rated, 8.2 A Isat (30 %), 44 mΩ max",L1,Abracon ASPI-4030S-4R7M-T,https://www.we-online.com/components/products/datasheet/74438357047.pdf
+1,74438357100,Würth Elektronik,"WE-MAPI 4030 SMT power inductor, 10 µH ±20 %, 3.05 A rated, 5.95 A Isat (30 %), 110 mΩ max",L3,Abracon ASPI-4030S-100M-T,https://www.we-online.com/components/products/datasheet/74438357100.pdf

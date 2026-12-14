@@ -1,0 +1,21 @@
+﻿Quantity per board,Manufacturer Part Number,Manufacturer,Value,Designators,Mouser Part Number,Notes,Link
+1,MKP1848520704K2,Vishay Roederstein,2uF,C1,75-MKP1848520704K2,,https://www.mouser.de/ProductDetail/Vishay-Roederstein/MKP1848520704K2?qs=i2mp%2Fn9EmlIrcjrkAqMz2A%3D%3D
+1,VY1332M59Y5UQ63V0,Vishay BC Components,3.3nF,C4,,,https://www.mouser.de/ProductDetail/Vishay-BC-Components/VY1332M59Y5UQ63V0?qs=YhDfSRCt1jSxb5NtHMih%252Bg%3D%3D
+2,UHW1V222MHD,Nichicon,2200uF,"C11,C13",,,https://www.mouser.de/ProductDetail/Nichicon/UHW1V222MHD?qs=Ajmft%252BTTukEyvgC3wSKqgA%3D%3D
+5,GRM32ER71J106MA12L,Murata,10uF 63V X7R 1210,"C20,C21,C22,C23,C24",,"Bottom side, hand-solder (too tightly packed for JLC). Schematic part. GRM32EC72A106KE05L (100 V X7S) also fits",https://www.mouser.de/ProductDetail/Murata-Electronics/GRM32ER71J106MA12L?qs=sGAEpiMZZMvsSlwiRhF8qn%2FMY8sF09EMeh8wJEgMAE8%252BGCkTp8bUmw%3D%3D
+4,C1210C562JDGACAUTO,KEMET,5.6nF,"C34,C35,C36,C37",,Resonant caps C_res. Read build note 260730 on their RMS current rating first,https://www.mouser.de/ProductDetail/KEMET/C1210C562JDGACAUTO?qs=By6Nw2ByBD3VuZ7quZlLow%3D%3D
+1,VMF256M3R8,Cornell Dubilier,3.8V 25F Supercap,C_start1,,,https://www.mouser.de/ProductDetail/Cornell-Dubilier-CDE/VMF256M3R8?qs=eP2BKZSCXI7tEWAxwE24mw%3D%3D
+1,0ADBC1600-BE,Bel Fuse,1.6A,F1,,F1 fuse (goes in F1.1/F1.2 clips),https://eu.mouser.com/ProductDetail/Bel-Fuse/0ADBC1600-BE?qs=rrS6PyfT74ehcAOXmfXChA%3D%3D
+2,01220083Z,Littelfuse,,"F1.1,F1.2",,Fuse clips for F1. Author notice 260812: F1 to RV1 gap is too small; low-profile 01220090Z (untested) is the suggested alternative,https://www.mouser.de/ProductDetail/Littelfuse/01220083Z?qs=95aqoVzNh5YRvw7yc4yLmA%3D%3D
+1,200241-1132,Molex,MegaFit,J1,,"No MPN in schematic; taken from its datasheet link. Mega-Fit 2-circuit vertical, 5.7 mm pitch",https://www.molex.com/en-us/products/part-detail/2002411132?display=pdf
+1,206832-0201,Molex,Molex Vert,J3,,No MPN in schematic; taken from its datasheet link. Micro-Fit+ 2-circuit,https://www.molex.com/en-us/products/part-detail-pdf/2068320201?display=pdf
+1,216571-3003,Molex,Molex 3 pin,J9,,No MPN in schematic; taken from its datasheet link. Micro-Fit+ 3-circuit. Footprint has NO hole for pin 2: clip pin 2 off before fitting,https://www.digikey.com/en/products/detail/molex/2165713003/14669338
+1,7443091100,Würth Elektronik,1uH,L2,,,https://www.mouser.de/ProductDetail/Wurth-Elektronik/7443091100?qs=d0WKAl%252BL4KYxr3swIfT6pQ%3D%3D
+1,SIHP24N80AE-GE3,Vishay Siliconix,SIHP24N80AE-GE3,Q3,,,https://www.mouser.de/ProductDetail/Vishay-Siliconix/SIHP24N80AE-GE3?qs=xZ%2FP%252Ba9zWqbBIa%2FWS96zgw%3D%3D
+1,IXYP8N90C3,IXYS (Littelfuse),IXYP8N90C3,Q4,,,https://www.mouser.de/ProductDetail/IXYS/IXYP8N90C3?qs=INK05T%2FwFA2y8W%252BDqn9C%252BA%3D%3D
+2,IMBG65R050M2HXTMA1,Infineon,IMBG65R050M2HXTMA1,"Q10,Q11",,"SiC FETs, TO-263-7, bottom side",https://www.mouser.com/c/?q=IMBG65R050M2HXTMA1
+1,B66363G0000X197,TDK (EPCOS),Ferrite Core,T1.1,871-B66363GX197,"ETD39 core, ungapped N97 (one half of the set)",https://www.mouser.de/ProductDetail/871-B66363GX197
+1,B66363G1000X127,TDK (EPCOS),Ferrite Core (gapped),T1.2,,"ETD39 core, 1.0 mm gap N27 (other half). Schematic comment says ""without air gap"": copy-paste slip",https://www.mouser.de/ProductDetail/EPCOS-TDK/B66363G1000X127?qs=wDNl1cNI0GtCaGtNmNbDKg%3D%3D
+1,TFPTL15L3901FL2B,Vishay Dale,3.9k PTC (read build guide!),TH1,,"Leaded PTC, off-board; mount per build guide",https://www.mouser.de/ProductDetail/Vishay-Dale/TFPTL15L3901FL2B?qs=EYbNv5wfoHs1U3qiZRAw9A%3D%3D
+1,RP-1212S,RECOM,RP-1212S,U1,,,https://www.mouser.de/ProductDetail/RECOM-Power/RP-1212S?qs=YWgezujkI1KjTZkjNYMtQA%3D%3D
+1,MP4581GN-P,Monolithic Power Systems,MP4581 (schematic: MP4541),U3,,Schematic says MP4541GN-Z (unavailable). Build note 260516: MP4581 is the 1:1 100 V version,https://www.mouser.de/ProductDetail/Monolithic-Power-Systems-MPS/MP4581GN-P?qs=CiayqK2gdcLCm6vOxM5qSQ%3D%3D
